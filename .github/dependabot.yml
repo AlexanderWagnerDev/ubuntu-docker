@@ -1,52 +1,122 @@
 version: 2
 updates:
-  - package-ecosystem: "github-actions"
-    directory: "/"
+  - package-ecosystem: docker
+    directory: /
+    target-branch: main
     schedule:
-      interval: "daily" 
-    target-branch: "main"
-  - package-ecosystem: "docker"
-    directory: "/"
+      interval: daily
+    cooldown:
+      default-days: 0
+    open-pull-requests-limit: 10
+    groups:
+      docker-all:
+        patterns:
+          - "*"
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: main
     schedule:
-      interval: "daily"
-    target-branch: "main"
-  - package-ecosystem: "github-actions"
-    directory: "/"
+      interval: daily
+    cooldown:
+      default-days: 0
+    open-pull-requests-limit: 10
+    groups:
+      github-actions-all:
+        patterns:
+          - "*"
+  - package-ecosystem: docker
+    directory: /
+    target-branch: builder
     schedule:
-      interval: "daily" 
-    target-branch: "builder"
-  - package-ecosystem: "docker"
-    directory: "/"
+      interval: daily
+    cooldown:
+      default-days: 0
+    open-pull-requests-limit: 10
+    groups:
+      docker-all:
+        patterns:
+          - "*"
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: builder
     schedule:
-      interval: "daily"
-    target-branch: "builder"
-  - package-ecosystem: "github-actions"
-    directory: "/"
+      interval: daily
+    cooldown:
+      default-days: 0
+    open-pull-requests-limit: 10
+    groups:
+      github-actions-all:
+        patterns:
+          - "*"
+  - package-ecosystem: docker
+    directory: /
+    target-branch: autoupdate
     schedule:
-      interval: "daily" 
-    target-branch: "autoupdate"
-  - package-ecosystem: "docker"
-    directory: "/"
+      interval: daily
+    cooldown:
+      default-days: 0
+    open-pull-requests-limit: 10
+    groups:
+      docker-all:
+        patterns:
+          - "*"
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: autoupdate
     schedule:
-      interval: "daily"
-    target-branch: "autoupdate"
-  - package-ecosystem: "github-actions"
-    directory: "/"
-    schedule:
-      interval: "daily" 
+      interval: daily
+    cooldown:
+      default-days: 0
+    open-pull-requests-limit: 10
+    groups:
+      github-actions-all:
+        patterns:
+          - "*"
+  - package-ecosystem: docker
+    directory: /
     target-branch: "24.04"
-  - package-ecosystem: "docker"
-    directory: "/"
     schedule:
-      interval: "daily"
+      interval: daily
+    cooldown:
+      default-days: 0
+    open-pull-requests-limit: 10
+    groups:
+      docker-all:
+        patterns:
+          - "*"
+  - package-ecosystem: github-actions
+    directory: /
     target-branch: "24.04"
-  - package-ecosystem: "github-actions"
-    directory: "/"
     schedule:
-      interval: "daily" 
+      interval: daily
+    cooldown:
+      default-days: 0
+    open-pull-requests-limit: 10
+    groups:
+      github-actions-all:
+        patterns:
+          - "*"
+  - package-ecosystem: docker
+    directory: /
     target-branch: "26.04"
-  - package-ecosystem: "docker"
-    directory: "/"
     schedule:
-      interval: "daily"
+      interval: daily
+    cooldown:
+      default-days: 0
+    open-pull-requests-limit: 10
+    groups:
+      docker-all:
+        patterns:
+          - "*"
+  - package-ecosystem: github-actions
+    directory: /
     target-branch: "26.04"
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 0
+    open-pull-requests-limit: 10
+    groups:
+      github-actions-all:
+        patterns:
+          - "*"
