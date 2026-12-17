@@ -13,5 +13,21 @@
     "/^maintenance\\//",
     "/^stable\\//",
     "/^feature\\//"
+  ],
+  "packageRules": [
+    {
+      "description": "Branch 24.04 builds the Ubuntu 24.04 image - never migrate it to another Ubuntu release",
+      "matchBaseBranches": ["24.04"],
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["ubuntu"],
+      "allowedVersions": "/^24\\.04/"
+    },
+    {
+      "description": "Branch 26.04 builds the Ubuntu 26.04 image - never migrate it to another Ubuntu release",
+      "matchBaseBranches": ["26.04"],
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["ubuntu"],
+      "allowedVersions": "/^26\\.04/"
+    }
   ]
 }
