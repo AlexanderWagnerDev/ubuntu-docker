@@ -4,23 +4,27 @@
 [![Docker](https://img.shields.io/badge/Docker-Ubuntu-E95420?style=flat-square&logo=ubuntu)](https://www.docker.com/)
 [![GitHub](https://img.shields.io/github/license/AlexanderWagnerDev/ubuntu-docker?style=flat-square)](https://github.com/AlexanderWagnerDev/ubuntu-docker)
 
-Production-ready Ubuntu Docker image with custom mirror configuration, CA certificates, and security updates.
+Production-ready Ubuntu Docker image with custom mirror configuration, CA certificates, and security
+updates.
 
 ---
 
 ## 🚀 Quick Start
 
 ### Docker Hub
+
 ```bash
 docker pull alexanderwagnerdev/ubuntu:latest
 ```
 
 ### GitHub Container Registry
+
 ```bash
 docker pull ghcr.io/alexanderwagnerdev/ubuntu-docker:latest
 ```
 
 ### Run
+
 ```bash
 docker run -it alexanderwagnerdev/ubuntu:latest
 ```
@@ -39,17 +43,20 @@ docker run -it alexanderwagnerdev/ubuntu:latest
 If you prefer to build the Docker image yourself:
 
 1. **Clone the repository**:
+
    ```bash
    git clone https://github.com/AlexanderWagnerDev/ubuntu-docker.git
    cd ubuntu-docker
    ```
 
 2. **Build the image**:
+
    ```bash
    docker build -t ubuntu-docker .
    ```
 
 3. **Run the container**:
+
    ```bash
    docker run -it ubuntu-docker
    ```
@@ -65,8 +72,10 @@ If you prefer to build the Docker image yourself:
 ## 🔗 Links
 
 - **Docker Hub:** [alexanderwagnerdev/ubuntu](https://hub.docker.com/r/alexanderwagnerdev/ubuntu)
-- **GitHub Container Registry:** [ghcr.io/alexanderwagnerdev/ubuntu-docker](https://github.com/AlexanderWagnerDev/ubuntu-docker/pkgs/container/ubuntu-docker)
-- **GitHub Repository:** [AlexanderWagnerDev/ubuntu-docker](https://github.com/AlexanderWagnerDev/ubuntu-docker)
+- **GitHub Container Registry:**
+  [ghcr.io/alexanderwagnerdev/ubuntu-docker](https://github.com/AlexanderWagnerDev/ubuntu-docker/pkgs/container/ubuntu-docker)
+- **GitHub Repository:**
+  [AlexanderWagnerDev/ubuntu-docker](https://github.com/AlexanderWagnerDev/ubuntu-docker)
 
 ## 📄 License
 
@@ -74,30 +83,34 @@ This project is open source and available under the GPL 3.0 License.
 
 ---
 
-# 🐳 Ubuntu Docker (Deutsch)
+## 🐳 Ubuntu Docker (Deutsch)
 
-Produktionsbereites Ubuntu Docker-Image mit eigener Mirror-Konfiguration, CA-Zertifikaten und Sicherheitsupdates.
+Produktionsbereites Ubuntu Docker-Image mit eigener Mirror-Konfiguration, CA-Zertifikaten und
+Sicherheitsupdates.
 
 ---
 
-## 🚀 Schnellstart
+### 🚀 Schnellstart
 
-### Docker Hub
+#### Docker Hub
+
 ```bash
 docker pull alexanderwagnerdev/ubuntu:latest
 ```
 
-### GitHub Container Registry
+#### GitHub Container Registry
+
 ```bash
 docker pull ghcr.io/alexanderwagnerdev/ubuntu-docker:latest
 ```
 
-### Ausführen
+#### Ausführen
+
 ```bash
 docker run -it alexanderwagnerdev/ubuntu:latest
 ```
 
-## ✨ Features
+### ✨ Features
 
 - 🚀 Basiert auf aktuellem Ubuntu LTS
 - 🔄 Automatische Sicherheitsupdates beim Build
@@ -106,27 +119,30 @@ docker run -it alexanderwagnerdev/ubuntu:latest
 - 🧹 Optimiert mit autoremove und Cache-Bereinigung
 - ✅ Produktionsbereit
 
-## 🔧 Selbst bauen
+### 🔧 Selbst bauen
 
 Falls du das Docker-Image selbst erstellen möchtest:
 
 1. **Repository klonen**:
+
    ```bash
    git clone https://github.com/AlexanderWagnerDev/ubuntu-docker.git
    cd ubuntu-docker
    ```
 
 2. **Image bauen**:
+
    ```bash
    docker build -t ubuntu-docker .
    ```
 
 3. **Container starten**:
+
    ```bash
    docker run -it ubuntu-docker
    ```
 
-## 📦 Inhalt
+### 📦 Inhalt
 
 - Aktuelles Ubuntu LTS Basis-Image
 - Aktualisierte System-Pakete
@@ -134,12 +150,14 @@ Falls du das Docker-Image selbst erstellen möchtest:
 - Eigene APT-Mirror-Konfiguration
 - Bereinigter Paket-Cache für optimale Größe
 
-## 🔗 Links
+### 🔗 Links
 
 - **Docker Hub:** [alexanderwagnerdev/ubuntu](https://hub.docker.com/r/alexanderwagnerdev/ubuntu)
-- **GitHub Container Registry:** [ghcr.io/alexanderwagnerdev/ubuntu-docker](https://github.com/AlexanderWagnerDev/ubuntu-docker/pkgs/container/ubuntu-docker)
-- **GitHub Repository:** [AlexanderWagnerDev/ubuntu-docker](https://github.com/AlexanderWagnerDev/ubuntu-docker)
+- **GitHub Container Registry:**
+  [ghcr.io/alexanderwagnerdev/ubuntu-docker](https://github.com/AlexanderWagnerDev/ubuntu-docker/pkgs/container/ubuntu-docker)
+- **GitHub Repository:**
+  [AlexanderWagnerDev/ubuntu-docker](https://github.com/AlexanderWagnerDev/ubuntu-docker)
 
-## 📄 Lizenz
+### 📄 Lizenz
 
 Dieses Projekt ist Open Source und unter der GPL 3.0-Lizenz verfügbar.
